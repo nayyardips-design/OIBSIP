@@ -31,3 +31,17 @@ This repository contains practical tasks completed as part of my Data Science in
 
 ## Repository Structure
 - Task-1-Iris-Flower-Classification/
+
+## . Model Evaluation Visualizations
+
+### Logistic Regression – Confusion Matrix
+![Logistic Regression Confusion Matrix](confusion_matrix_logisticregression.png)
+
+### KNN – Confusion Matrix
+![KNN Confusion Matrix](confusion_matrix_knn.png)
+
+### Decision Tree – Confusion Matrix
+![Decision Tree Confusion Matrix](confusion_matrix_decision_tree.png)
+
+### Model Accuracy Comparison
+![Model Comparison](model_comparison.png)
